@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="30" viewBox="0 0 192 30" fill="none" role="img" aria-label="Available for new projects">
+  <title>Available for new projects</title>
+  <defs>
+    <linearGradient id="bs-bg" x1="0" y1="0" x2="0" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="bs-border" x1="0" y1="0" x2="0" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="50%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#231D3B"/>
+    </linearGradient>
+    <radialGradient id="bs-glow" cx="17" cy="15" r="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="191" height="29" rx="14.5" fill="url(#bs-bg)" stroke="url(#bs-border)" stroke-width="1"/>
+  <circle cx="17" cy="15" r="7.5" fill="url(#bs-glow)"/>
+  <circle cx="17" cy="15" r="3.6" fill="#834DFB"/>
+  <circle cx="17" cy="15" r="1.6" fill="#C4A7FF"/>
+  <text x="30" y="19.2" fill="#F5F3FF" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="-0.01em">Available for new projects</text>
+</svg>

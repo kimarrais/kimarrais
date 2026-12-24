@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" fill="none" role="img" aria-label="Tailwind CSS">
+  <title>Tailwind CSS</title>
+  <defs>
+    <linearGradient id="st-bg-tailwindcss" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="st-bd-tailwindcss" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="45%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="st-gl-tailwindcss" cx="23" cy="2" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="st-cp-tailwindcss">
+      <rect x="0.5" y="0.5" width="45" height="45" rx="11.5"/>
+    </clipPath>
+    <linearGradient id="st-glyph-tailwindcss" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#C4A7FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-bg-tailwindcss)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-gl-tailwindcss)" clip-path="url(#st-cp-tailwindcss)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" stroke="url(#st-bd-tailwindcss)" stroke-width="1"/>
+  <g transform="translate(12, 12) scale(0.91667)">
+    <path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" fill="url(#st-glyph-tailwindcss)"/>
+  </g>
+</svg>

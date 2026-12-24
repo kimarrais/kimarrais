@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" fill="none" role="img" aria-label="CSS3">
+  <title>CSS3</title>
+  <defs>
+    <linearGradient id="st-bg-css3" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="st-bd-css3" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="45%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="st-gl-css3" cx="23" cy="2" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="st-cp-css3">
+      <rect x="0.5" y="0.5" width="45" height="45" rx="11.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-bg-css3)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-gl-css3)" clip-path="url(#st-cp-css3)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" stroke="url(#st-bd-css3)" stroke-width="1"/>
+  <g transform="translate(12, 12) scale(0.91667)">
+    <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z" fill="#F5F3FF"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="38" viewBox="0 0 122 38" fill="none" role="img" aria-label="Bio &amp; Links">
+  <title>Bio &amp; Links (kimarrais.com/bio)</title>
+  <defs>
+    <linearGradient id="ct-bi-bg" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="ct-bi-bd" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="50%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="ct-bi-gl" cx="61" cy="0" r="67" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ct-bi-cp">
+      <rect x="0.5" y="0.5" width="121" height="37" rx="9.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="121" height="37" rx="9.5" fill="url(#ct-bi-bg)"/>
+  <rect x="0.5" y="0.5" width="121" height="37" rx="9.5" fill="url(#ct-bi-gl)" clip-path="url(#ct-bi-cp)"/>
+  <rect x="0.5" y="0.5" width="121" height="37" rx="9.5" stroke="url(#ct-bi-bd)" stroke-width="1"/>
+  <g transform="translate(14, 11)" stroke="#A78BFA" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="8" cy="8" r="6.5"/>
+    <ellipse cx="8" cy="8" rx="3" ry="6.5"/>
+    <path d="M2 8H14"/>
+  </g>
+  <text x="39" y="23.5" fill="#F5F3FF" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.01em">Bio &amp; Links</text>
+</svg>

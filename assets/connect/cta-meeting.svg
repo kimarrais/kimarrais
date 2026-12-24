@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="38" viewBox="0 0 196 38" fill="none" role="img" aria-label="Book a 15-min meeting">
+  <title>Book a 15-min meeting (Cal.com)</title>
+  <defs>
+    <linearGradient id="ct-mt-bg" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="ct-mt-bd" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="50%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="ct-mt-gl" cx="98" cy="0" r="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ct-mt-cp">
+      <rect x="0.5" y="0.5" width="195" height="37" rx="9.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="195" height="37" rx="9.5" fill="url(#ct-mt-bg)"/>
+  <rect x="0.5" y="0.5" width="195" height="37" rx="9.5" fill="url(#ct-mt-gl)" clip-path="url(#ct-mt-cp)"/>
+  <rect x="0.5" y="0.5" width="195" height="37" rx="9.5" stroke="url(#ct-mt-bd)" stroke-width="1"/>
+  <g transform="translate(14, 11)" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="1.5" y="2.5" width="13" height="12" rx="2.2"/>
+    <path d="M5 1V3.5M11 1V3.5M1.5 6.5H14.5"/>
+    <circle cx="5.5" cy="10.2" r="0.8" fill="#A78BFA" stroke="none"/>
+    <circle cx="8" cy="10.2" r="0.8" fill="#A78BFA" stroke="none"/>
+    <circle cx="10.5" cy="10.2" r="0.8" fill="#A78BFA" stroke="none"/>
+  </g>
+  <text x="39" y="23.5" fill="#F5F3FF" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.01em">Book a 15-min meeting</text>
+</svg>

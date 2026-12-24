@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" fill="none" role="img" aria-label="Framer">
+  <title>Framer</title>
+  <defs>
+    <linearGradient id="st-bg-framer" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="st-bd-framer" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="45%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="st-gl-framer" cx="23" cy="2" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="st-cp-framer">
+      <rect x="0.5" y="0.5" width="45" height="45" rx="11.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-bg-framer)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-gl-framer)" clip-path="url(#st-cp-framer)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" stroke="url(#st-bd-framer)" stroke-width="1"/>
+  <g transform="translate(13, 13) scale(0.83333)">
+    <path d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z" fill="#F5F3FF"/>
+  </g>
+</svg>

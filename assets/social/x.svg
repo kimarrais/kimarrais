@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42" fill="none" role="img" aria-label="X">
+  <title>X</title>
+  <defs>
+    <linearGradient id="so-bg-x" x1="0" y1="0" x2="0" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="so-bd-x" x1="0" y1="0" x2="0" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="45%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="so-gl-x" cx="21" cy="2" r="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.20"/>
+      <stop offset="68%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="so-cp-x">
+      <rect x="0.5" y="0.5" width="41" height="41" rx="10.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="41" height="41" rx="10.5" fill="url(#so-bg-x)"/>
+  <rect x="0.5" y="0.5" width="41" height="41" rx="10.5" fill="url(#so-gl-x)" clip-path="url(#so-cp-x)"/>
+  <rect x="0.5" y="0.5" width="41" height="41" rx="10.5" stroke="url(#so-bd-x)" stroke-width="1"/>
+  <g transform="translate(12.75, 12.75) scale(0.84601)">
+    <path d="M15.3589 0.914447H18.3502L11.8166 8.40127L19.5033 18.5893H13.4853L8.77164 12.4092L3.37776 18.5893H0.385221L7.37349 10.5808L3.1341e-05 0.914447H6.1716L10.4319 6.56187L15.3589 0.914447ZM14.3106 16.795H15.9684L5.26958 2.61489H3.49234L14.3106 16.795Z" fill="#F5F3FF"/>
+  </g>
+</svg>

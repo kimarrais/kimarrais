@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="38" viewBox="0 0 184 38" fill="none" role="img" aria-label="arraiskim@gmail.com">
+  <title>Email Kim (arraiskim@gmail.com)</title>
+  <defs>
+    <linearGradient id="ct-em-bg" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="ct-em-bd" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="50%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="ct-em-gl" cx="92" cy="0" r="101" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ct-em-cp">
+      <rect x="0.5" y="0.5" width="183" height="37" rx="9.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="183" height="37" rx="9.5" fill="url(#ct-em-bg)"/>
+  <rect x="0.5" y="0.5" width="183" height="37" rx="9.5" fill="url(#ct-em-gl)" clip-path="url(#ct-em-cp)"/>
+  <rect x="0.5" y="0.5" width="183" height="37" rx="9.5" stroke="url(#ct-em-bd)" stroke-width="1"/>
+  <g transform="translate(14, 11) scale(0.533333)">
+    <path d="M11.25 5.00018H18.75C22.8748 5.00018 24.9371 5.00018 26.2186 6.2816C27.5 7.563 27.5 9.6254 27.5 13.7502V16.2502C27.5 20.3749 27.5 22.4373 26.2186 23.7188C24.9371 25.0002 22.8748 25.0002 18.75 25.0002H11.25C7.12521 25.0002 5.06281 25.0002 3.78141 23.7188C2.5 22.4373 2.5 20.3749 2.5 16.2502V13.7502C2.5 9.6254 2.5 7.563 3.78141 6.2816C5.06281 5.00018 7.12521 5.00018 11.25 5.00018Z" fill="#A78BFA" stroke="#A78BFA" stroke-width="1.875" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28.7505 10L17.9702 14.4495C16.0817 15.1835 13.9193 15.1835 12.0307 14.4495L1.25049 10" stroke="#11121B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text x="39" y="23.5" fill="#F5F3FF" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="-0.01em">arraiskim@gmail.com</text>
+</svg>

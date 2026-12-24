@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46" fill="none" role="img" aria-label="Git">
+  <title>Git</title>
+  <defs>
+    <linearGradient id="st-bg-git" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161826"/>
+      <stop offset="100%" stop-color="#0E1019"/>
+    </linearGradient>
+    <linearGradient id="st-bd-git" x1="0" y1="0" x2="0" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4A378A"/>
+      <stop offset="45%" stop-color="#2E2454"/>
+      <stop offset="100%" stop-color="#221C3A"/>
+    </linearGradient>
+    <radialGradient id="st-gl-git" cx="23" cy="2" r="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834DFB" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#834DFB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="st-cp-git">
+      <rect x="0.5" y="0.5" width="45" height="45" rx="11.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-bg-git)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" fill="url(#st-gl-git)" clip-path="url(#st-cp-git)"/>
+  <rect x="0.5" y="0.5" width="45" height="45" rx="11.5" stroke="url(#st-bd-git)" stroke-width="1"/>
+  <g transform="translate(12, 12) scale(0.91667)">
+    <path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187" fill="#F5F3FF"/>
+  </g>
+</svg>

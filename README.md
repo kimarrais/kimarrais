@@ -1,10 +1,10 @@
-<p align="center">
-  <img src="./banner-fluted-glass-named.png" alt="Kim Arrais Freitas — Designer Engineer" width="100%" />
+﻿<p align="center">
+  <img src="./banner-fluted-glass-named.webp" alt="Kim Arrais Freitas — Designer Engineer" width="100%" />
 </p>
 
 <br />
 
-<img align="right" src="./about-side-visual.png" alt="Kim Arrais Freitas" width="210" />
+<img align="right" src="./about-side-visual.webp" alt="Kim Arrais Freitas" width="210" />
 
 ### About
 
@@ -83,5 +83,4 @@ I'm a **Designer Engineer** with over 3 years of experience bridging product des
 ---
 
 <p align="center"><sub><strong>Let’s work together?</strong></sub></p>
-
 
